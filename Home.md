@@ -10,4 +10,9 @@ Happy Minecraft playing!  Thank Lusin.
 ## Tutorial
 **If you need a tutorial on how to use this legit Minecraft FPS hack, there is [LUSIN'S VIDEO TUTORIAL](https://youtu.be/saqhJBy2X8M)**
 
+## Follow Lusin
+* [Lusin's Youtube](https://www.youtube.com/c/Lusin333?sub_confirmation=1)
+* [Lusin's Github](https://github.com/Lusin333)
+* [Lusin's Twitter](https://twitter.com/Lusin333)
+* [Lusin's Instagram](https://instagram.com/LusinCriminal)
 
