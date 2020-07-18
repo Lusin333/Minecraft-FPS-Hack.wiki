@@ -6,6 +6,6 @@ After many weeks of programming and testing, Lusin finally created the Minecraft
 Happy Minecraft playing!  Thank Lusin.
 
 ## Tutorial
-**If you need a tutorial on how to use this legit Minecraft FPS hack, there is[LUSIN'S VIDEO TUTORIAL](https://youtu.be/saqhJBy2X8M)**
+**If you need a tutorial on how to use this legit Minecraft FPS hack, there is [LUSIN'S VIDEO TUTORIAL](https://youtu.be/saqhJBy2X8M)**
 
 
