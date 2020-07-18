@@ -1,3 +1,5 @@
+# Minecraft FPS Hack Wiki
+
 ## History
 Lusin created this legendary Minecraft hack because lagging sucks.  If you need more fps in Minecraft, use this hack.  I hate lagging so much.  No one else created a solution for low FPS in Minecraft, so Lusin thought **_"FUCK IT, I'LL DO IT MYSELF."_**
 
